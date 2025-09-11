@@ -107,20 +107,30 @@ To copy the output from HDFS to your local machine:
 
 ## Sample Input: 
  ```bash
-   Hello world
-   Hello Hadoop
-   Hadoop is powerful
-   Hadoop is used for big data
+  Hello world
+  Hello Hadoop
+  Hadoop is powerful
+  Hadoop is used for big data
+  Cloud Computing is awesome
    ```
 
 ## Expected output: 
  ```bash
-Hadoop 3
-Hello 2
-used 1
-for 1
-big 1
-data 1
-powerful 1
-world 1
+Hadoop	3
+Hello	2
+Cloud	1
+world	1
+own	1
+powerful	1
+for	1
+Create	1
+Computing	1
+awesome	1
+dataset	1
+your	1
+data	1
+input	1
+used	1
+big	1
    ```
+
